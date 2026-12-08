@@ -28,7 +28,6 @@
       "center": true,
       "fullScreen": false,
       "alwaysOnTop": false,
-      "icon": "/public/icon.png",
       "enableInspector": false,
       "borderless": false,
       "maximize": false,
