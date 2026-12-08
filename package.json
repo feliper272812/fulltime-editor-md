@@ -1,0 +1,12 @@
+{
+  "name": "fulltime-editor-md",
+  "version": "1.0.0",
+  "description": "Editor e Visualizador de Arquivos Markdown Portatil - FullTime Technology",
+  "scripts": {
+    "dev": "neu run",
+    "build": "neu build --release"
+  },
+  "devDependencies": {
+    "@neutralinojs/neu": "^11.2.0"
+  }
+}
